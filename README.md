@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm Geet Tiwari
 
-<!--
-**sandy2810-bit/sandy2810-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Branch: Computer Science and Engineering in AIML
+📅 Year: 1st Year  
 
-Here are some ideas to get you started:
+💡 About Me:  
+I am a passionate student interested in learning Python, building real-world projects, and improving my problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Goals:
+- Learn advanced Python
+- Build GUI and real-world applications
+- Contribute to open-source projects
+
+📫 Connect with me:
+- Email: tiwarigeet2810@outlook.com
+- Phone: 977X8X9X45
