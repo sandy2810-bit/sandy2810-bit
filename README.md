@@ -13,5 +13,5 @@ Goals:
 - Contribute to open-source projects
 
 Connect with me:
-- Email: tiwarigeet2810@outlook.com
+- Email: tiwarigeet2810@outlook.com and geet.25bai10389@vitbhopal.ac.in
 - Phone: 977X8X9X45
